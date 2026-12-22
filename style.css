@@ -1,0 +1,257 @@
+
+/* CULORILE PRINCIPALE */
+
+:root {
+    --ink: #252525;
+    --paper: #f7f5f0;
+    --sand: #eae4da;
+    --accent: #75634f;
+}
+
+
+/* STIL GENERAL */
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--ink);
+    background-color: var(--paper);
+    line-height: 1.7;
+}
+
+h2,
+.hero-title {
+    font-family: Georgia, serif;
+    font-weight: 400;
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 1.25rem;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section,
+header {
+    scroll-margin-top: 85px;
+}
+
+
+/* MENIU DE NAVIGARE */
+
+.navbar {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    letter-spacing: 0.06em;
+}
+
+.navbar-brand span {
+    font-weight: normal;
+}
+
+.nav-link {
+    margin-left: 0.35rem;
+    margin-right: 0.35rem;
+}
+
+.nav-link:hover {
+    color: #d8cbb9;
+}
+
+
+/* HEADER - CAROUSEL */
+
+.carousel-item img {
+    height: clamp(380px, 68vh, 680px);
+    object-fit: cover;
+}
+
+.carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.68),
+        rgba(0, 0, 0, 0.18)
+    );
+}
+
+.carousel-caption {
+    z-index: 1;
+    text-align: left;
+    bottom: 20%;
+}
+
+.hero-title {
+    font-size: clamp(2rem, 5vw, 4.5rem);
+    line-height: 1.1;
+    max-width: 720px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    z-index: 2;
+    width: 10%;
+}
+
+.carousel-caption .eyebrow {
+    color: white;
+}
+
+
+/* TITLURILE MICI ALE SECTIUNILOR */
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+
+/* SPATIEREA SECTIUNILOR */
+
+.section-space {
+    padding-top: clamp(3rem, 7vw, 6rem);
+    padding-bottom: clamp(3rem, 7vw, 6rem);
+}
+
+.sand {
+    background-color: var(--sand);
+}
+
+.intro {
+    max-width: 720px;
+    margin-bottom: 2rem;
+}
+
+
+/* SECTIUNEA DESPRE MINE */
+
+.about-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+
+/* CARDURILE DE SERVICII */
+
+.card {
+    border: none;
+    border-radius: 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 210px;
+    object-fit: cover;
+    border-radius: 0;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.price {
+    font-weight: bold;
+    color: var(--accent);
+    margin-bottom: 0;
+}
+
+
+/* GALERIA DE PROIECTE */
+
+.project-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+
+.project-image:hover {
+    opacity: 0.85;
+}
+
+
+/* CONTACT */
+
+#contact p {
+    overflow-wrap: anywhere;
+}
+
+#contact i {
+    margin-right: 8px;
+    color: var(--accent);
+}
+
+
+/* FOOTER */
+
+footer {
+    overflow-wrap: anywhere;
+}
+
+.social a {
+    color: white;
+    font-size: 1.4rem;
+    margin-right: 0.75rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social a:hover {
+    color: #d8cbb9;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 575px) {
+
+    .carousel-caption {
+        bottom: 15%;
+    }
+
+    .carousel-caption .eyebrow {
+        letter-spacing: 0.08em;
+    }
+
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .navbar-brand {
+        font-size: 1rem;
+    }
+
+    .social a {
+        margin-right: 1.2rem;
+    }
+}
+
+.social img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.social a:hover img {
+    opacity: 0.7;
+    transform: translateY(-3px);
+}
